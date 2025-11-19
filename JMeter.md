@@ -31,7 +31,3 @@ La evaluación del rendimiento del proyecto **Colegio Mentes Creativas** se real
 | Percentil 95 | < 800 ms | Asegurar que los picos de carga no afecten la experiencia |
 | Tasa de error | 0% – 1% máximo | Asegurar estabilidad del servicio |
 | Caída o timeout | No permitido | Evitar interrupciones que afecten el aprendizaje |
-
----
-
-Si deseas, puedo generar una tabla de resultados simulados o una gráfica en formato Markdown/mermaid para incluir en la Wiki.
