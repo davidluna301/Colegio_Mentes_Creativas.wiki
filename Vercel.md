@@ -24,6 +24,3 @@ El despliegue del proyecto **Colegio Mentes Creativas** se realiza mediante **Ve
   "installCommand": "npm install",
   "devCommand": "npm run dev"
 }
-
-<img width="638" height="316" alt="image" src="https://github.com/user-attachments/assets/22cf9795-13d5-4f9a-a36d-e66641a0a31d" />
-
